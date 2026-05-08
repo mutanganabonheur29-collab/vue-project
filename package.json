@@ -1,0 +1,20 @@
+{
+  "name": "digital-patient-checkin",
+  "version": "1.0.0",
+  "description": "Digital Patient Check-in System with Vue.js",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.2",
+    "pinia": "^2.1.7",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.5.2",
+    "vite": "^5.4.21"
+  }
+}
